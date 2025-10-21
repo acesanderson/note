@@ -10,7 +10,6 @@ console = Console()
 
 OBSIDIAN_PATH_STRING = os.getenv("OBSIDIAN_PATH")
 OBSIDIAN_PATH = Path(OBSIDIAN_PATH_STRING).expanduser()
-print(OBSIDIAN_PATH)
 
 
 def get_stdin() -> str:
